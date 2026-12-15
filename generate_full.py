@@ -54,15 +54,16 @@ def build(dark):
         y=392+i*28; txt(66,y,"*",16,reds[3],"bold"); txt(92,y,sha,15,reds[2]); txt(190,y,msg,15)
     # stack
     panel_box(40,582,840,150,"stack  $ ls ~/stack")
-    stack=["Python","FastAPI","Flutter","TypeScript","SQLite","PostgreSQL","Linux","Docker","LiveKit","PySide6"]
+    stack=["Python","FastAPI","Flutter","TypeScript","SQLite","PostgreSQL","Linux","Docker"]
     x=66
     for i,sname in enumerate(stack):
-        if i==5: x=66
-        y=662 if i<5 else 706; bw=118
+        if i in (4,8): x=66
+        y=652 if i<4 else (692 if i<8 else 0); bw=190
+        if i>=8: continue
         P.append(f'<rect x="{x}" y="{y-24}" width="{bw}" height="36" rx="8" fill="{bg}" stroke="{border}"/>')
         for k in range(3):
             P.append(f'<rect x="{x+10+k*13}" y="{y-13}" width="9" height="9" rx="2" fill="{reds[1+k%3]}"/>')
-        txt(x+52,y+2,sname,14)
+        txt(x+54,y+2,sname,15)
         x+=bw+16
     # stats + languages
     panel_box(40,756,405,196,"stats")

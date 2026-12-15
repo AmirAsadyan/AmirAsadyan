@@ -1065,56 +1065,46 @@
 <text x="190" y="532" font-family="ui-monospace,Menlo,monospace" font-size="15" font-weight="normal" fill="#1f2328" text-anchor="start">init: software developer, Iran</text>
 <rect x="40" y="582" width="840" height="150" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
 <text x="62" y="616" font-family="ui-monospace,Menlo,monospace" font-size="15" font-weight="bold" fill="#ff4d4d" text-anchor="start">stack  $ ls ~/stack</text>
-<rect x="66" y="638" width="118" height="36" rx="8" fill="#ffffff" stroke="#d0d7de"/>
-<rect x="76" y="649" width="9" height="9" rx="2" fill="#8b1e1e"/>
-<rect x="89" y="649" width="9" height="9" rx="2" fill="#c62f35"/>
-<rect x="102" y="649" width="9" height="9" rx="2" fill="#ff4d4d"/>
-<text x="118" y="664" font-family="ui-monospace,Menlo,monospace" font-size="14" font-weight="normal" fill="#1f2328" text-anchor="start">Python</text>
-<rect x="200" y="638" width="118" height="36" rx="8" fill="#ffffff" stroke="#d0d7de"/>
-<rect x="210" y="649" width="9" height="9" rx="2" fill="#8b1e1e"/>
-<rect x="223" y="649" width="9" height="9" rx="2" fill="#c62f35"/>
-<rect x="236" y="649" width="9" height="9" rx="2" fill="#ff4d4d"/>
-<text x="252" y="664" font-family="ui-monospace,Menlo,monospace" font-size="14" font-weight="normal" fill="#1f2328" text-anchor="start">FastAPI</text>
-<rect x="334" y="638" width="118" height="36" rx="8" fill="#ffffff" stroke="#d0d7de"/>
-<rect x="344" y="649" width="9" height="9" rx="2" fill="#8b1e1e"/>
-<rect x="357" y="649" width="9" height="9" rx="2" fill="#c62f35"/>
-<rect x="370" y="649" width="9" height="9" rx="2" fill="#ff4d4d"/>
-<text x="386" y="664" font-family="ui-monospace,Menlo,monospace" font-size="14" font-weight="normal" fill="#1f2328" text-anchor="start">Flutter</text>
-<rect x="468" y="638" width="118" height="36" rx="8" fill="#ffffff" stroke="#d0d7de"/>
-<rect x="478" y="649" width="9" height="9" rx="2" fill="#8b1e1e"/>
-<rect x="491" y="649" width="9" height="9" rx="2" fill="#c62f35"/>
-<rect x="504" y="649" width="9" height="9" rx="2" fill="#ff4d4d"/>
-<text x="520" y="664" font-family="ui-monospace,Menlo,monospace" font-size="14" font-weight="normal" fill="#1f2328" text-anchor="start">TypeScript</text>
-<rect x="602" y="638" width="118" height="36" rx="8" fill="#ffffff" stroke="#d0d7de"/>
-<rect x="612" y="649" width="9" height="9" rx="2" fill="#8b1e1e"/>
-<rect x="625" y="649" width="9" height="9" rx="2" fill="#c62f35"/>
-<rect x="638" y="649" width="9" height="9" rx="2" fill="#ff4d4d"/>
-<text x="654" y="664" font-family="ui-monospace,Menlo,monospace" font-size="14" font-weight="normal" fill="#1f2328" text-anchor="start">SQLite</text>
-<rect x="66" y="682" width="118" height="36" rx="8" fill="#ffffff" stroke="#d0d7de"/>
-<rect x="76" y="693" width="9" height="9" rx="2" fill="#8b1e1e"/>
-<rect x="89" y="693" width="9" height="9" rx="2" fill="#c62f35"/>
-<rect x="102" y="693" width="9" height="9" rx="2" fill="#ff4d4d"/>
-<text x="118" y="708" font-family="ui-monospace,Menlo,monospace" font-size="14" font-weight="normal" fill="#1f2328" text-anchor="start">PostgreSQL</text>
-<rect x="200" y="682" width="118" height="36" rx="8" fill="#ffffff" stroke="#d0d7de"/>
-<rect x="210" y="693" width="9" height="9" rx="2" fill="#8b1e1e"/>
-<rect x="223" y="693" width="9" height="9" rx="2" fill="#c62f35"/>
-<rect x="236" y="693" width="9" height="9" rx="2" fill="#ff4d4d"/>
-<text x="252" y="708" font-family="ui-monospace,Menlo,monospace" font-size="14" font-weight="normal" fill="#1f2328" text-anchor="start">Linux</text>
-<rect x="334" y="682" width="118" height="36" rx="8" fill="#ffffff" stroke="#d0d7de"/>
-<rect x="344" y="693" width="9" height="9" rx="2" fill="#8b1e1e"/>
-<rect x="357" y="693" width="9" height="9" rx="2" fill="#c62f35"/>
-<rect x="370" y="693" width="9" height="9" rx="2" fill="#ff4d4d"/>
-<text x="386" y="708" font-family="ui-monospace,Menlo,monospace" font-size="14" font-weight="normal" fill="#1f2328" text-anchor="start">Docker</text>
-<rect x="468" y="682" width="118" height="36" rx="8" fill="#ffffff" stroke="#d0d7de"/>
-<rect x="478" y="693" width="9" height="9" rx="2" fill="#8b1e1e"/>
-<rect x="491" y="693" width="9" height="9" rx="2" fill="#c62f35"/>
-<rect x="504" y="693" width="9" height="9" rx="2" fill="#ff4d4d"/>
-<text x="520" y="708" font-family="ui-monospace,Menlo,monospace" font-size="14" font-weight="normal" fill="#1f2328" text-anchor="start">LiveKit</text>
-<rect x="602" y="682" width="118" height="36" rx="8" fill="#ffffff" stroke="#d0d7de"/>
-<rect x="612" y="693" width="9" height="9" rx="2" fill="#8b1e1e"/>
-<rect x="625" y="693" width="9" height="9" rx="2" fill="#c62f35"/>
-<rect x="638" y="693" width="9" height="9" rx="2" fill="#ff4d4d"/>
-<text x="654" y="708" font-family="ui-monospace,Menlo,monospace" font-size="14" font-weight="normal" fill="#1f2328" text-anchor="start">PySide6</text>
+<rect x="66" y="628" width="190" height="36" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<rect x="76" y="639" width="9" height="9" rx="2" fill="#8b1e1e"/>
+<rect x="89" y="639" width="9" height="9" rx="2" fill="#c62f35"/>
+<rect x="102" y="639" width="9" height="9" rx="2" fill="#ff4d4d"/>
+<text x="120" y="654" font-family="ui-monospace,Menlo,monospace" font-size="15" font-weight="normal" fill="#1f2328" text-anchor="start">Python</text>
+<rect x="272" y="628" width="190" height="36" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<rect x="282" y="639" width="9" height="9" rx="2" fill="#8b1e1e"/>
+<rect x="295" y="639" width="9" height="9" rx="2" fill="#c62f35"/>
+<rect x="308" y="639" width="9" height="9" rx="2" fill="#ff4d4d"/>
+<text x="326" y="654" font-family="ui-monospace,Menlo,monospace" font-size="15" font-weight="normal" fill="#1f2328" text-anchor="start">FastAPI</text>
+<rect x="478" y="628" width="190" height="36" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<rect x="488" y="639" width="9" height="9" rx="2" fill="#8b1e1e"/>
+<rect x="501" y="639" width="9" height="9" rx="2" fill="#c62f35"/>
+<rect x="514" y="639" width="9" height="9" rx="2" fill="#ff4d4d"/>
+<text x="532" y="654" font-family="ui-monospace,Menlo,monospace" font-size="15" font-weight="normal" fill="#1f2328" text-anchor="start">Flutter</text>
+<rect x="684" y="628" width="190" height="36" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<rect x="694" y="639" width="9" height="9" rx="2" fill="#8b1e1e"/>
+<rect x="707" y="639" width="9" height="9" rx="2" fill="#c62f35"/>
+<rect x="720" y="639" width="9" height="9" rx="2" fill="#ff4d4d"/>
+<text x="738" y="654" font-family="ui-monospace,Menlo,monospace" font-size="15" font-weight="normal" fill="#1f2328" text-anchor="start">TypeScript</text>
+<rect x="66" y="668" width="190" height="36" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<rect x="76" y="679" width="9" height="9" rx="2" fill="#8b1e1e"/>
+<rect x="89" y="679" width="9" height="9" rx="2" fill="#c62f35"/>
+<rect x="102" y="679" width="9" height="9" rx="2" fill="#ff4d4d"/>
+<text x="120" y="694" font-family="ui-monospace,Menlo,monospace" font-size="15" font-weight="normal" fill="#1f2328" text-anchor="start">SQLite</text>
+<rect x="272" y="668" width="190" height="36" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<rect x="282" y="679" width="9" height="9" rx="2" fill="#8b1e1e"/>
+<rect x="295" y="679" width="9" height="9" rx="2" fill="#c62f35"/>
+<rect x="308" y="679" width="9" height="9" rx="2" fill="#ff4d4d"/>
+<text x="326" y="694" font-family="ui-monospace,Menlo,monospace" font-size="15" font-weight="normal" fill="#1f2328" text-anchor="start">PostgreSQL</text>
+<rect x="478" y="668" width="190" height="36" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<rect x="488" y="679" width="9" height="9" rx="2" fill="#8b1e1e"/>
+<rect x="501" y="679" width="9" height="9" rx="2" fill="#c62f35"/>
+<rect x="514" y="679" width="9" height="9" rx="2" fill="#ff4d4d"/>
+<text x="532" y="694" font-family="ui-monospace,Menlo,monospace" font-size="15" font-weight="normal" fill="#1f2328" text-anchor="start">Linux</text>
+<rect x="684" y="668" width="190" height="36" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<rect x="694" y="679" width="9" height="9" rx="2" fill="#8b1e1e"/>
+<rect x="707" y="679" width="9" height="9" rx="2" fill="#c62f35"/>
+<rect x="720" y="679" width="9" height="9" rx="2" fill="#ff4d4d"/>
+<text x="738" y="694" font-family="ui-monospace,Menlo,monospace" font-size="15" font-weight="normal" fill="#1f2328" text-anchor="start">Docker</text>
 <rect x="40" y="756" width="405" height="196" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
 <text x="62" y="790" font-family="ui-monospace,Menlo,monospace" font-size="15" font-weight="bold" fill="#ff4d4d" text-anchor="start">stats</text>
 <text x="66" y="812" font-family="ui-monospace,Menlo,monospace" font-size="14" font-weight="normal" fill="#57606a" text-anchor="start">focus</text>
