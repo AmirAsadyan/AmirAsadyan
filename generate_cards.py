@@ -140,9 +140,9 @@ for theme,t in THEMES.items():
         (ASSETS/f"{name}-{theme}.svg").write_text(fn(t))
 readme=['<div align="center">','']
 for name,_ in CARDS:
-    readme += [f'<picture><source media="(prefers-color-scheme: dark)" srcset="assets/{name}-dark.svg?v=6">'
-               f'<source media="(prefers-color-scheme: light)" srcset="assets/{name}-light.svg?v=6">'
-               f'<img alt="{name}" src="assets/{name}-dark.svg?v=6" width="100%"></picture>','']
+    readme += [f'<picture><source media="(prefers-color-scheme: dark)" srcset="assets/{name}-dark.svg?v=9">'
+               f'<source media="(prefers-color-scheme: light)" srcset="assets/{name}-light.svg?v=9">'
+               f'<img alt="{name}" src="assets/{name}-dark.svg?v=9" width="100%"></picture>','']
 readme += ['[Telegram](https://t.me/Asadyan)','','</div>']
 (OUT/"README.md").write_text("\n".join(readme))
 print("CARDS_OK", sum(os.path.getsize(ASSETS/f) for f in os.listdir(ASSETS))//1024, "KB")
