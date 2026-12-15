@@ -53,3 +53,28 @@ for dark,suffix in [(True,"dark"),(False,"light")]:
     (OUT/f"name-{suffix}.svg").write_text(name_svg(dark))
     (OUT/f"portrait-{suffix}.svg").write_text(portrait_svg(dark))
 print("SVG_OK")
+
+def grid_svg(dark):
+    import random
+    random.seed(82)
+    cols, rows, cell, gap = 52, 7, 11, 3
+    w, h = cols*(cell+gap), rows*(cell+gap)
+    bg = "#0d1117" if dark else "#ffffff"
+    empty = "#161b22" if dark else "#ebedf0"
+    greens = ["#0e4429", "#006d32", "#26a641", "#39d353"]
+    parts = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">',
+             f'<rect width="{w}" height="{h}" fill="{bg}"/>']
+    for x in range(cols):
+        for y in range(rows):
+            level = random.choices([0,1,2,3,4], weights=[35,25,20,12,8])[0]
+            fill = empty if level == 0 else greens[level-1]
+            delay = round(x*0.04 + y*0.02, 2)
+            parts.append(f'<rect x="{x*(cell+gap)}" y="{y*(cell+gap)}" width="{cell}" height="{cell}" rx="2" '
+                         f'fill="{fill}" opacity="0"><animate attributeName="opacity" values="0;1" '
+                         f'begin="{delay}s" dur="0.35s" fill="freeze"/></rect>')
+    parts.append('</svg>')
+    return "\n".join(parts)
+
+for dark, suffix in [(True, "dark"), (False, "light")]:
+    (OUT/f"grid-{suffix}.svg").write_text(grid_svg(dark))
+print("GRID_OK")
