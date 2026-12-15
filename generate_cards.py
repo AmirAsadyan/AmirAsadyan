@@ -32,19 +32,19 @@ def txt(x,y,s,t,size=16,fill=None,weight="normal",anchor="start",cls="",delay=0,
     return (f'<text x="{x}" y="{y}"{c}{st} font-family="{fam}" font-size="{size}" font-weight="{weight}" '
             f'fill="{fill or t["text"]}" text-anchor="{anchor}">{esc(s)}</text>')
 def header(t):
-    P=[]; cell,gap=26,7; cols=23; width=cols*(cell+gap)-gap; x0=(880-width)//2; y0=56; idx=0
+    P=['<defs><linearGradient id="hg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5eead4"/><stop offset="0.55" stop-color="#2dd4bf"/><stop offset="1" stop-color="#0d9488"/></linearGradient></defs>']; cell,gap=26,7; cols=23; width=cols*(cell+gap)-gap; x0=(880-width)//2; y0=56; idx=0
     for li,ch in enumerate("AMIR"):
         for r,row in enumerate(FONT[ch]):
             for c,bit in enumerate(row):
                 x=x0+(li*6+c)*(cell+gap); y=y0+r*(cell+gap)
                 if bit=="1":
-                    P.append(f'<rect class="hp" style="animation-delay:{round(0.2+idx*0.02,2)}s" x="{x}" y="{y}" width="{cell}" height="{cell}" rx="5" fill="{t["ramp"][4]}"/>'); idx+=1
+                    P.append(f'<rect class="hp" style="animation-delay:{round(0.2+idx*0.02,2)}s" x="{x}" y="{y}" width="{cell}" height="{cell}" rx="5" fill="url(#hg)"/>'); idx+=1
                 else:
                     P.append(f'<rect x="{x}" y="{y}" width="{cell}" height="{cell}" rx="5" fill="{t["empty"]}" opacity="0.7"/>')
-    P.append(txt(440,340,"Amir Asadyan",34,t["text"],"bold","middle","h",0.5,False))
-    P.append(txt(440,376,"Software developer building Rayvesta",18,t["muted"],"normal","middle","h",0.65,False))
+    P.append(txt(440,340,"Amir Asadyan",t,34,t["text"],"bold","middle","h",0.5,False))
+    P.append(txt(440,376,"Software developer building Rayvesta",t,18,t["muted"],"normal","middle","h",0.65,False))
     P.append(f'<rect class="hp" style="animation-delay:.8s" x="408" y="392" width="11" height="11" rx="2" fill="{t["accent"]}"/>')
-    P.append(txt(446,403,"Iran",16,t["muted"],"normal","start","h",0.8,False))
+    P.append(txt(446,403,"Iran",t,16,t["muted"],"normal","start","h",0.8,False))
     return card(436,t,P)
 def about(t):
     P=[txt(36,44,"about  $ git log --graph",t,16,t["accent"],"bold")]

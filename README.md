@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=9"><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg?v=9"><img alt="hero" src="assets/hero-dark.svg?v=9" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=9"><source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg?v=9"><img alt="header" src="assets/header-dark.svg?v=9" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg?v=9"><source media="(prefers-color-scheme: light)" srcset="assets/about-light.svg?v=9"><img alt="about" src="assets/about-dark.svg?v=9" width="100%"></picture>
 
