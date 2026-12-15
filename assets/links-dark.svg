@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="140" viewBox="0 0 880 140"><style><![CDATA[
+@keyframes build{0%{opacity:0;transform:translateY(10px)}12%{opacity:1;transform:translateY(0)}86%{opacity:1}96%,100%{opacity:0}}
+@keyframes pop{0%{opacity:0;transform:scale(.4)}10%{opacity:1;transform:scale(1)}86%{opacity:1}96%,100%{opacity:0}}
+@keyframes drop{0%{opacity:0;transform:translateY(-26px)}12%{opacity:1;transform:translateY(0)}86%{opacity:1}96%,100%{opacity:0}}
+@keyframes draw{0%{transform:scaleY(0)}30%{transform:scaleY(1)}86%{transform:scaleY(1)}96%,100%{transform:scaleY(0)}}
+.b{animation:build 8s ease-in-out infinite both}
+.p{animation:pop 8s ease-in-out infinite both;transform-box:fill-box;transform-origin:center}
+.d{animation:drop 8s ease-in-out infinite both}
+.ln{animation:draw 8s ease-in-out infinite both;transform-box:fill-box;transform-origin:top}
+.h{animation:build 12s ease-in-out infinite both}
+.hp{animation:pop 12s ease-in-out infinite both;transform-box:fill-box;transform-origin:center}
+.f{animation:build 14s ease-in-out infinite both}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important;transform:none!important}}
+]]></style><rect x="1" y="1" width="878" height="138" rx="16" fill="#0d1a18" stroke="#1e3a36"/><text x="36" y="44" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="16" font-weight="bold" fill="#2dd4bf" text-anchor="start">links</text><g class="p" style="animation-delay:.2s"><rect x="36" y="64" width="240" height="52" rx="26" fill="#0f766e"/><text x="156" y="97" font-family="system-ui,sans-serif" font-size="16" font-weight="bold" fill="#ffffff" text-anchor="middle">Telegram  @Asadyan</text></g><text x="300" y="97" class="b" style="animation-delay:0.5s" font-family="system-ui,sans-serif" font-size="14" font-weight="normal" fill="#8fb3ad" text-anchor="start">the one door that is open</text></svg>
