@@ -32,28 +32,20 @@ def txt(x,y,s,t,size=16,fill=None,weight="normal",anchor="start",cls="",delay=0,
     return (f'<text x="{x}" y="{y}"{c}{st} font-family="{fam}" font-size="{size}" font-weight="{weight}" '
             f'fill="{fill or t["text"]}" text-anchor="{anchor}">{esc(s)}</text>')
 def header(t):
-    P=[]; img=Image.open(OUT/"anime-avatar.webp").convert("L")
-    w,h=img.size; s=min(w,h); img=img.crop(((w-s)//2,0,(w+s)//2,s))
-    img=ImageEnhance.Brightness(img).enhance(1.6); img=ImageEnhance.Contrast(img).enhance(1.3)
-    n=40; img=img.resize((n,n)); px=img.load()
-    for yy in range(n):
-        for xx in range(n):
-            v=px[xx,yy]/255; lvl=min(4,int(v*5))
-            P.append(f'<rect class="hp" style="animation-delay:{round((xx+yy)*0.012,2)}s" x="{40+xx*6.4:.1f}" y="{36+yy*6.4:.1f}" width="5.4" height="5.4" rx="1.2" fill="{t["ramp"][lvl]}"/>')
-    random.seed(82); cell,gap=21,6; x0,y0=360,52; idx=0
+    P=[]; cell,gap=26,7; cols=23; width=cols*(cell+gap)-gap; x0=(880-width)//2; y0=56; idx=0
     for li,ch in enumerate("AMIR"):
         for r,row in enumerate(FONT[ch]):
             for c,bit in enumerate(row):
                 x=x0+(li*6+c)*(cell+gap); y=y0+r*(cell+gap)
                 if bit=="1":
-                    P.append(f'<rect class="hp" style="animation-delay:{round(0.3+idx*0.02,2)}s" x="{x}" y="{y}" width="{cell}" height="{cell}" rx="4" fill="{t["ramp"][4]}"/>'); idx+=1
+                    P.append(f'<rect class="hp" style="animation-delay:{round(0.2+idx*0.02,2)}s" x="{x}" y="{y}" width="{cell}" height="{cell}" rx="5" fill="{t["ramp"][4]}"/>'); idx+=1
                 else:
-                    P.append(f'<rect x="{x}" y="{y}" width="{cell}" height="{cell}" rx="4" fill="{t["empty"]}" opacity="0.7"/>')
-    P.append(txt(360,272,"Amir Asadyan",t,30,t["text"],"bold","start","h",0.5,False))
-    P.append(txt(360,302,"Software developer building Rayvesta",t,17,t["muted"],"normal","start","h",0.65,False))
-    P.append(f'<rect class="hp" style="animation-delay:.8s" x="360" y="318" width="11" height="11" rx="2" fill="{t["accent"]}"/>')
-    P.append(txt(382,329,"Iran",t,16,t["muted"],"normal","start","h",0.8,False))
-    return card(352,t,P)
+                    P.append(f'<rect x="{x}" y="{y}" width="{cell}" height="{cell}" rx="5" fill="{t["empty"]}" opacity="0.7"/>')
+    P.append(txt(440,340,"Amir Asadyan",34,t["text"],"bold","middle","h",0.5,False))
+    P.append(txt(440,376,"Software developer building Rayvesta",18,t["muted"],"normal","middle","h",0.65,False))
+    P.append(f'<rect class="hp" style="animation-delay:.8s" x="408" y="392" width="11" height="11" rx="2" fill="{t["accent"]}"/>')
+    P.append(txt(446,403,"Iran",16,t["muted"],"normal","start","h",0.8,False))
+    return card(436,t,P)
 def about(t):
     P=[txt(36,44,"about  $ git log --graph",t,16,t["accent"],"bold")]
     P.append(f'<rect class="ln" x="52" y="66" width="3" height="176" fill="{t["ramp"][2]}"/>')
