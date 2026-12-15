@@ -32,7 +32,7 @@ def txt(x,y,s,t,size=16,fill=None,weight="normal",anchor="start",cls="",delay=0,
     return (f'<text x="{x}" y="{y}"{c}{st} font-family="{fam}" font-size="{size}" font-weight="{weight}" '
             f'fill="{fill or t["text"]}" text-anchor="{anchor}">{esc(s)}</text>')
 def header(t):
-    P=[]; img=Image.open(OUT.parent/"profile-images/user-profile-reference.jpg").convert("L")
+    P=[]; img=Image.open(OUT/"anime-avatar.webp").convert("L")
     w,h=img.size; s=min(w,h); img=img.crop(((w-s)//2,0,(w+s)//2,s))
     img=ImageEnhance.Brightness(img).enhance(1.6); img=ImageEnhance.Contrast(img).enhance(1.3)
     n=40; img=img.resize((n,n)); px=img.load()
