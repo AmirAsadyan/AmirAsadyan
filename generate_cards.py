@@ -133,7 +133,7 @@ def footer(t):
         P.append(f'<rect class="p" style="animation-delay:{round(0.4+i*0.09,2)}s;animation-duration:14s" x="{36+i*24}" y="68" width="19" height="15" rx="3" fill="{t["ramp"][1+i%4]}"/>')
     P.append(txt(36,118,"✓ Everything up-to-date",t,16,t["accent"],"bold","start","f",2.8))
     return card(142,t,P)
-CARDS=[("header",header),("about",about),("stack",stack),("stats",stats),
+CARDS=[("hero3",header),("about",about),("stack",stack),("stats",stats),
        ("languages",languages),("streak",streak),("projects",projects),("links",links),("footer",footer)]
 for theme,t in THEMES.items():
     for name,fn in CARDS:
