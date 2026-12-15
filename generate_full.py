@@ -30,8 +30,9 @@ def build(dark):
                 else:
                     P.append(f'<rect x="{x}" y="{y}" width="{cell}" height="{cell}" rx="3" fill="{empty}" opacity="0.6"/>')
     txt(52,225,"Amir Asadyan",30,text,"bold")
-    txt(52,256,"Software developer building Rayvesta — school management platform",16,muted)
-    txt(52,282,"Iran · Python · FastAPI · Flutter · TypeScript",15,muted)
+    txt(52,256,"Software developer building Rayvesta",16,muted)
+    txt(52,282,"school management platform",16,muted)
+    txt(52,308,"Iran · Python · FastAPI · Flutter",15,muted)
     # portrait right
     img=Image.open(OUT.parent/"profile-images/user-profile-reference.jpg").convert("RGB")
     w,h=img.size; s=min(w,h); img=img.crop(((w-s)//2,0,(w+s)//2,s))

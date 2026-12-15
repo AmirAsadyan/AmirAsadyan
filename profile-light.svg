@@ -141,8 +141,9 @@
 <rect x="514" y="176" width="17" height="17" rx="3" fill="#ebedf0" opacity="0.6"/>
 <rect x="536" y="176" width="17" height="17" rx="3" fill="#ebedf0"><animate attributeName="fill" values="#ebedf0;#ff4d4d;#c62f35;#ff4d4d" keyTimes="0;0.15;0.5;1" begin="1.6s" dur="4s" repeatCount="indefinite"/></rect>
 <text x="52" y="225" font-family="ui-monospace,Menlo,monospace" font-size="30" font-weight="bold" fill="#1f2328" text-anchor="start">Amir Asadyan</text>
-<text x="52" y="256" font-family="ui-monospace,Menlo,monospace" font-size="16" font-weight="normal" fill="#57606a" text-anchor="start">Software developer building Rayvesta — school management platform</text>
-<text x="52" y="282" font-family="ui-monospace,Menlo,monospace" font-size="15" font-weight="normal" fill="#57606a" text-anchor="start">Iran · Python · FastAPI · Flutter · TypeScript</text>
+<text x="52" y="256" font-family="ui-monospace,Menlo,monospace" font-size="16" font-weight="normal" fill="#57606a" text-anchor="start">Software developer building Rayvesta</text>
+<text x="52" y="282" font-family="ui-monospace,Menlo,monospace" font-size="16" font-weight="normal" fill="#57606a" text-anchor="start">school management platform</text>
+<text x="52" y="308" font-family="ui-monospace,Menlo,monospace" font-size="15" font-weight="normal" fill="#57606a" text-anchor="start">Iran · Python · FastAPI · Flutter</text>
 <rect x="560" y="36" width="9" height="9" rx="2" fill="rgb(0,0,0)" opacity="0"><animate attributeName="opacity" values="0.25;1;1;0.25" keyTimes="0;0.2;0.8;1" begin="0.0s" dur="6s" repeatCount="indefinite"/></rect>
 <rect x="571" y="36" width="9" height="9" rx="2" fill="rgb(0,0,0)" opacity="0"><animate attributeName="opacity" values="0.25;1;1;0.25" keyTimes="0;0.2;0.8;1" begin="0.02s" dur="6s" repeatCount="indefinite"/></rect>
 <rect x="582" y="36" width="9" height="9" rx="2" fill="rgb(0,0,0)" opacity="0"><animate attributeName="opacity" values="0.25;1;1;0.25" keyTimes="0;0.2;0.8;1" begin="0.04s" dur="6s" repeatCount="indefinite"/></rect>
