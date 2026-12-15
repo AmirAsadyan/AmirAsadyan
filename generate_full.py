@@ -26,7 +26,7 @@ def build(dark):
                 if bit=="1":
                     d=round(idx*0.025,2); idx+=1
                     P.append(f'<rect x="{x}" y="{y}" width="{cell}" height="{cell}" rx="3" fill="{empty}">'
-                             f'<animate attributeName="fill" values="{empty};{reds[1]};{reds[3]}" begin="{d}s" dur="0.55s" fill="freeze"/></rect>')
+                             f'<animate attributeName="fill" values="{empty};{reds[3]};{reds[2]};{reds[3]}" keyTimes="0;0.15;0.5;1" begin="{d}s" dur="4s" repeatCount="indefinite"/></rect>')
                 else:
                     P.append(f'<rect x="{x}" y="{y}" width="{cell}" height="{cell}" rx="3" fill="{empty}" opacity="0.6"/>')
     txt(52,225,"Amir Asadyan",30,text,"bold")
@@ -41,7 +41,7 @@ def build(dark):
         for xx in range(n):
             r,g,b=px[xx,yy]; d=round((xx+yy)*0.018,2)
             P.append(f'<rect x="{560+xx*11}" y="{36+yy*11}" width="9" height="9" rx="2" fill="rgb({r},{g},{b})" opacity="0">'
-                     f'<animate attributeName="opacity" values="0;1" begin="{d}s" dur="0.35s" fill="freeze"/></rect>')
+                     f'<animate attributeName="opacity" values="0.25;1;1;0.25" keyTimes="0;0.2;0.8;1" begin="{d}s" dur="6s" repeatCount="indefinite"/></rect>')
     # about git log
     panel_box(40,320,840,238,"about  $ git log --graph")
     log=[("a1b2c3d","(HEAD -> main) live online classes: whiteboard, polls, attendance"),
@@ -75,7 +75,7 @@ def build(dark):
         y=812+i*34; txt(501,y,name,14); 
         P.append(f'<rect x="610" y="{y-12}" width="190" height="12" rx="6" fill="{empty}"/>')
         P.append(f'<rect x="610" y="{y-12}" width="{int(190*pct/100)}" height="12" rx="6" fill="{reds[2]}">'
-                 f'<animate attributeName="width" values="0;{int(190*pct/100)}" begin="{0.3+i*0.15}s" dur="0.7s" fill="freeze"/></rect>')
+                 f'<animate attributeName="width" values="0;{int(190*pct/100)};{int(190*pct/100)}" keyTimes="0;0.25;1" begin="{0.3+i*0.15}s" dur="6s" repeatCount="indefinite"/></rect>')
         txt(812,y,f"{pct}%",13,muted)
     # streak heatmap
     panel_box(40,976,840,196,"streak  contributions")
